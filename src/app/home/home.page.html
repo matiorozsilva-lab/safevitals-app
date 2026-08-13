@@ -1,0 +1,80 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title class="title-center">
+      safe vitals
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+
+  <!-- Resumen de salud -->
+  <div class="summary-container">
+    <div class="health-summary">
+      <ion-icon name="heart" class="icon heart-icon"></ion-icon>
+      <p>75</p>
+      <p>BPM</p>
+    </div>
+    <div class="health-summary">
+      <ion-icon name="water" class="icon"></ion-icon>
+      <p>98%</p>
+      <p>SpO2</p>
+    </div>
+    <div class="health-summary">
+      <ion-icon name="walk" class="icon"></ion-icon>
+      <p>3,500</p>
+      <p>Pasos</p>
+    </div>
+  </div>
+
+  <!-- Notificaciones -->
+  <div class="notifications-container">
+    <div class="notification reminder">
+      <ion-icon name="notifications" class="reminder-icon"></ion-icon>
+      <span>Recordatorio: Tomar medicación en 30 min.</span>
+    </div>
+    <div class="notification appointment">
+      <ion-icon name="notifications-outline" class="appointment-icon"></ion-icon>
+      <span>Cita médica mañana a las 10:00 AM</span>
+    </div>
+  </div>
+
+  <!-- Opciones del menú -->
+  <ion-list>
+    <ion-item button>
+      <ion-icon name="calendar-outline" slot="start"></ion-icon>
+      <ion-label>Citas médicas</ion-label>
+    </ion-item>
+    <ion-item button>
+      <ion-icon name="folder-outline" slot="start"></ion-icon>
+      <ion-label>Historial Médicos</ion-label>
+    </ion-item>
+    <ion-item button>
+      <ion-icon name="medkit-outline" slot="start"></ion-icon>
+      <ion-label>Seguimiento de Tratamiento</ion-label>
+    </ion-item>
+    <ion-item button>
+      <ion-icon name="settings-outline" slot="start"></ion-icon>
+      <ion-label>Configuración de Notificaciones</ion-label>
+    </ion-item>
+  </ion-list>
+
+</ion-content>
+
+<!-- Menú inferior -->
+<ion-tabs>
+  <ion-tab-bar slot="bottom">
+    <ion-tab-button tab="home">
+      <ion-icon name="home-outline"></ion-icon>
+    </ion-tab-button>
+    <ion-tab-button tab="stats">
+      <ion-icon name="stats-chart-outline"></ion-icon>
+    </ion-tab-button>
+    <ion-tab-button tab="profile">
+      <ion-icon name="person-outline"></ion-icon>
+    </ion-tab-button>
+    <ion-tab-button tab="settings">
+      <ion-icon name="settings-outline"></ion-icon>
+    </ion-tab-button>
+  </ion-tab-bar>
+</ion-tabs>

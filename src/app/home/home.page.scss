@@ -1,0 +1,97 @@
+.title-center {
+  text-align: center;
+  font-family: 'Over the Rainbow', cursive; /* Asegúrate de importar esta fuente */
+  font-size: 2rem;
+  margin-top: 20px;
+}
+
+/* Resumen de salud */
+.summary-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  padding: 20px;
+  background-color: #eeeeee; /* Fondo plomo oscuro */
+  border-radius: 15px;
+  text-align: center;
+  margin: 20px;
+}
+
+.health-summary {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.icon {
+  font-size: 2.5rem;
+}
+
+.heart-icon {
+  color: #ff3b30; /* Rojo para BPM */
+}
+
+/* Notificaciones */
+.notifications-container {
+  background-color: #eeeeee;
+  padding: 15px;
+  margin: 20px;
+  border-radius: 10px;
+}
+
+.notification {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.reminder-icon {
+  color: #ff3b30; /* Rojo para recordatorios */
+  margin-right: 10px;
+}
+
+.appointment-icon {
+  color: #007bff; /* Azul para citas */
+  margin-right: 10px;
+}
+
+.notification span {
+  color: #333;
+  font-size: 1rem;
+}
+
+/* Estilos de la lista de opciones */
+ion-list {
+  margin: 20px 0;
+}
+
+ion-item {
+  --padding-start: 10px;
+  --inner-padding-end: 10px;
+}
+
+ion-icon {
+  font-size: 1.5rem;
+  color: #333;
+}
+
+ion-footer {
+  --background: #fff;
+}
+
+/* Íconos del menú inferior */
+ion-tab-button ion-icon {
+  font-size: 1.5rem;
+  color: #333;
+}
+
+ion-tab-bar {
+  --background: #ffffff;
+  --color-selected: #ff3b30; /* Color de la pestaña seleccionada */
+  --color: #333; /* Color de las pestañas no seleccionadas */
+}
+
+ion-tab-button {
+  padding: 10px 0;
+}
+

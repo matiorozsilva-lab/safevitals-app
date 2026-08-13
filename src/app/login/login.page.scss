@@ -1,0 +1,122 @@
+.login-page {
+  --background: #ffffff;
+}
+
+.bg-image {
+  background-image: url('../../assets/img/bg.png');
+  background-size: 100% 200%;
+  background-position: center bottom;
+  height: 40vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  padding-bottom: 20px;
+}
+
+.title {
+  font-family: 'Over the Rainbow', cursive;
+  font-size: 3rem;
+  color: #ffffff;
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.7);
+}
+
+.login-card {
+  background-color: #ffffff;
+  border-radius: 20px 30px 0 0;
+  padding: 20px;
+  margin-top: -20px;
+  margin-left: 40px;
+  width: 280px;
+  height: 400px;
+}
+
+.toggle-container {
+  display: flex;
+  background-color: #e0e0e0;
+  border-radius: 25px;
+  position: relative;
+  margin-bottom: 20px;
+  overflow: hidden;
+}
+
+.toggle-slider {
+  position: absolute;
+  width: 50%;
+  height: 100%;
+  background-color: #FF4D00; /* Color naranja */
+  border-radius: 25px;
+  transition: transform 0.3s ease; /* Transición del deslizamiento */
+}
+
+.toggle-option {
+  flex: 1;
+  text-align: center;
+  padding: 10px;
+  z-index: 1;
+  color: #ffffff;
+  transition: 0.3s;
+}
+
+.toggle-option.active {
+  color: #ffffff;
+}
+
+.subtitle-container {
+  position: relative;
+  margin-bottom: 30px;
+}
+
+.subtitle {
+  font-family: 'Berkshire Swash', cursive;
+  text-align: center;
+  font-size: 1.0rem;
+  margin-bottom: 10px;
+}
+
+.subtitle-line {
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 280px;
+  height: 2px;
+  background-color: #000000;
+}
+
+.input-container {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+ion-input {
+  --background: transparent;
+  --padding-start: 0;
+  --padding-end: 0;
+  --padding-bottom: 5px;
+  margin-bottom: 0;
+}
+
+.input-line {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background-color: #cccccc;
+}
+
+.forgot-password {
+  display: block;
+  text-align: right;
+  color: #8f8f8f;
+  margin-bottom: 20px;
+  text-decoration: none;
+  font-size: 0.8rem;
+}
+
+.submit-button {
+  --background: #FF4D00;
+  --background-activated: #FF4D00;
+  --border-radius: 25px;
+  margin-top: 20px;
+}

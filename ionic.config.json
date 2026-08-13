@@ -1,0 +1,7 @@
+{
+  "name": "SafeVitals",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}

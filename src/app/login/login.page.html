@@ -1,0 +1,53 @@
+<ion-content class="login-page">
+  <div class="bg-image">
+    <h1 class="title">Safe vitals</h1>
+  </div>
+  <div class="login-card">
+    <!-- Toggle Container -->
+    <div class="toggle-container">
+      <div class="toggle-slider" [ngStyle]="{ 'transform': isLogin ? 'translateX(0)' : 'translateX(100%)' }"></div>
+      <div class="toggle-option" (click)="toggle()" [class.active]="isLogin">Iniciar Sesión</div>
+      <div class="toggle-option" (click)="toggle()" [class.active]="!isLogin">Registrarse</div>
+    </div>
+    
+    <!-- Subtitle Container -->
+    <div class="subtitle-container">
+      <h2 class="subtitle">{{ isLogin ? 'Estamos listos para cuidarte!' : 'Bienvenido a SafeVitals!' }}</h2>
+      <div class="subtitle-line"></div>
+    </div>
+    <!-- Formulario -->
+    <form id="form">
+      <!-- Inputs para Iniciar Sesión -->
+      <div class="input-container" *ngIf="isLogin">
+        <ion-input type="email" placeholder="Correo Electrónico" required></ion-input>
+        <div class="input-line"></div>
+      </div>
+      <div class="input-container" *ngIf="isLogin">
+        <ion-input type="password" placeholder="Contraseña" required></ion-input>
+        <div class="input-line"></div>
+      </div>
+      <!-- Inputs para Registrarse -->
+      <div class="input-container" *ngIf="!isLogin">
+        <ion-input type="text" placeholder="Nombre" required></ion-input>
+        <div class="input-line"></div>
+      </div>
+      <div class="input-container" *ngIf="!isLogin">
+        <ion-input type="email" placeholder="Correo Electrónico" required></ion-input>
+        <div class="input-line"></div>
+      </div>
+      <div class="input-container" *ngIf="!isLogin">
+        <ion-input type="password" placeholder="Contraseña" required></ion-input>
+        <div class="input-line"></div>
+      </div>
+      <div class="input-container" *ngIf="!isLogin">
+        <ion-input type="password" placeholder="Confirmar Contraseña"></ion-input>
+        <div class="input-line"></div>
+      </div>
+      <!-- Forgot Password & Submit Button -->
+      <a *ngIf="isLogin" href="#" class="forgot-password">¿Olvidaste tu contraseña?</a>
+      <ion-button expand="block" class="submit-button" id="submit-button">
+        {{ isLogin ? 'Iniciar Sesión' : 'Registrarse' }}
+      </ion-button>
+    </form>
+  </div>
+</ion-content>
